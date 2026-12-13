@@ -177,7 +177,8 @@ export default function Booking({
           <span className="dot">.</span>
         </h3>
         <p className="success-lead">
-          Envie o pedido para o {barber.firstName} pelo WhatsApp.
+          Demonstração: este agendamento ficou salvo só neste navegador. Nada foi enviado — para falar com o{" "}
+          {barber.firstName}, use os canais abaixo.
         </p>
         <div className="ticket">
           <div className="ticket-row ticket-protocol">
